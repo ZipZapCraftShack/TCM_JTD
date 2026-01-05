@@ -38,4 +38,4 @@ gem 'jekyll-theme-primer'    # Optional: Primer theme (remove if unused)
 gem 'wdm', '>= 0.1.0' if Gem.win_platform? # File system event monitoring for auto-regeneration
 
 # --- Main Site Theme ---
-gem 'just-the-docs', '~> 0.10.1' # Main documentation theme
+gem 'just-the-docs', '~> 0.11.1' # Main documentation theme
